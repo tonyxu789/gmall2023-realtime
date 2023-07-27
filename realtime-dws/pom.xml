@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>gmall2023-realtime</artifactId>
+        <groupId>com.atguigu</groupId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>realtime-dws</artifactId>
+    <packaging>pom</packaging>
+    <modules>
+        <module>realtime-dws-traffic-keyword</module>
+        <module>realtime-dws-traffic-vc-ch-ar-isnew-pageview</module>
+        <module>realtime-dws-traffic-home-detail-pageview</module>
+        <module>realtime-dws-user-login</module>
+        <module>realtime-dws-user-register</module>
+        <module>realtime-dws-trade-card-uu</module>
+        <module>realtime-dws-trade-payment</module>
+        <module>realtime-dws-trade-order</module>
+        <module>realtime-dws-trade-sku-order</module>
+        <module>realtime-dws-trade-province-order</module>
+        <module>realtime-dws-trade-trademark-category-user-refund</module>
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.atguigu</groupId>
+            <artifactId>realtime-common</artifactId>
+            <version>1.0-SNAPSHOT</version>
+            <scope>provided</scope>
+        </dependency>
+
+    </dependencies>
+
+</project>
