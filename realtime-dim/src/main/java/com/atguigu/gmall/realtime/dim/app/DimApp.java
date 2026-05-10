@@ -227,6 +227,7 @@ public class DimApp extends BaseApp {
         // useSSL=false
         Properties props = new Properties();
         props.setProperty("useSSL", "false");
+        props.setProperty("allowPublicKeyRetrieval", "true");
         MySqlSource<String> mySqlSource = MySqlSource.<String>builder()
             .hostname(Constant.MYSQL_HOST)
             .port(Constant.MYSQL_PORT)
